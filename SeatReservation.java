@@ -126,5 +126,4 @@ public class SeatReservation {
             System.err.println(e.getMessage() + "\nIncorrect seat notation. Try again.");
         }
     }
-
 }
