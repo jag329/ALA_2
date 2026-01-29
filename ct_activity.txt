@@ -1,0 +1,13 @@
+Pseudocode:
+    Class Product
+        * String id
+        * double totalRevenue
+    Iterating through each file 
+        * Use a regex to separate these values
+        * Extract the id, quantity, and price
+        * Compare to existing Product id's
+            * If it's unique, create a new Product object and add it to the array
+            * If you match it, totalRevenue += (quantity * price)
+        * Once hasNext = false, move onto next file
+    Once all the data is collected, organize by each Product object in the array and display their id and total revenue.
+    -> Write to a new file.
